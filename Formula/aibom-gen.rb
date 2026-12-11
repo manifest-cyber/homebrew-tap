@@ -5,13 +5,13 @@
 class AibomGen < Formula
   desc "A tool to generate AIBOMs from AI models."
   homepage "https://github.com/manifest-cyber/aibom-gen"
-  version "0.0.8"
+  version "0.0.9"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/manifest-cyber/aibom-gen/releases/download/v0.0.8/aibom-gen_darwin_x86_64.tar.gz"
-      sha256 "9d1e29da99781cf161e620fc7a326ad25b9a15d8e9b77b8fdadff36f05ef4dbb"
+      url "https://github.com/manifest-cyber/aibom-gen/releases/download/v0.0.9/aibom-gen_darwin_x86_64.tar.gz"
+      sha256 "b2aed311900a1948805dad3bb155f74cde3c42a2932db2db9f59ca67558972a3"
 
       define_method(:install) do
         bin.install "aibom-gen"
@@ -22,8 +22,8 @@ class AibomGen < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/manifest-cyber/aibom-gen/releases/download/v0.0.8/aibom-gen_darwin_arm64.tar.gz"
-      sha256 "7852bf18dc71926bfc337e2a901cf3a0927bac56d96b28ff0f43830394070381"
+      url "https://github.com/manifest-cyber/aibom-gen/releases/download/v0.0.9/aibom-gen_darwin_arm64.tar.gz"
+      sha256 "106a1888d831b174e22c40bae4b95c5df8dcdd5b01576df48aa48744e0b8bab5"
 
       define_method(:install) do
         bin.install "aibom-gen"
@@ -37,8 +37,8 @@ class AibomGen < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/manifest-cyber/aibom-gen/releases/download/v0.0.8/aibom-gen_linux_x86_64.tar.gz"
-      sha256 "0b68205feb0a9501639b4d15be28adf35b1e31138838e3fe91db7107dc48406f"
+      url "https://github.com/manifest-cyber/aibom-gen/releases/download/v0.0.9/aibom-gen_linux_x86_64.tar.gz"
+      sha256 "b59db178c7a632f442fe2dc1b0d04db78693b1fce4707063d9ba70d8f0538e67"
       define_method(:install) do
         bin.install "aibom-gen"
         bash_completion.install "completions/aibom-gen.bash" => "aibom-gen"
@@ -48,8 +48,8 @@ class AibomGen < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/manifest-cyber/aibom-gen/releases/download/v0.0.8/aibom-gen_linux_armv7.tar.gz"
-      sha256 "a6767fa15fa685dbb7aa9842723918e56bf64b2fac1d6d655a6c60f995c2a857"
+      url "https://github.com/manifest-cyber/aibom-gen/releases/download/v0.0.9/aibom-gen_linux_armv7.tar.gz"
+      sha256 "58c767118e06e08fd153c17a928e9f34aca7b2ee8383bd064cf39f5658e8b89a"
       define_method(:install) do
         bin.install "aibom-gen"
         bash_completion.install "completions/aibom-gen.bash" => "aibom-gen"
@@ -59,8 +59,8 @@ class AibomGen < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/manifest-cyber/aibom-gen/releases/download/v0.0.8/aibom-gen_linux_arm64.tar.gz"
-      sha256 "f7bf14e3e0d960c9bfe3754e6a70909fc3d9dddf9070d8e157ccb85a24dc807f"
+      url "https://github.com/manifest-cyber/aibom-gen/releases/download/v0.0.9/aibom-gen_linux_arm64.tar.gz"
+      sha256 "dc3e34ccfb36da0f8f3492d58fde5076022356ec1d689dd2a89be1a06438f11d"
       define_method(:install) do
         bin.install "aibom-gen"
         bash_completion.install "completions/aibom-gen.bash" => "aibom-gen"
