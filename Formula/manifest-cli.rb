@@ -5,13 +5,13 @@
 class ManifestCli < Formula
   desc "a toolkit for sbom generation, merge and publish to the Manifest platform"
   homepage "https://github.com/manifest-cyber/cli"
-  version "0.40.2"
+  version "0.40.3"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/manifest-cyber/cli/releases/download/v0.40.2/manifest-cli_darwin_arm64.tar.gz"
-      sha256 "d10af525dfef513b26e233c71839b0a60608f9155c07100fd1e0733ba5af56d1"
+      url "https://github.com/manifest-cyber/cli/releases/download/v0.40.3/manifest-cli_darwin_arm64.tar.gz"
+      sha256 "a08ebf041b3a253b5c09b37bfefc63428fea535cac22891c727d3760cde7c85b"
 
       define_method(:install) do
         bin.install "manifest-cli"
@@ -25,8 +25,8 @@ class ManifestCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/manifest-cyber/cli/releases/download/v0.40.2/manifest-cli_linux_x86_64.tar.gz"
-      sha256 "9ca5f3d55676eff69a9104072886fd596f2d05fb4c4f69861544007fb0568094"
+      url "https://github.com/manifest-cyber/cli/releases/download/v0.40.3/manifest-cli_linux_x86_64.tar.gz"
+      sha256 "6248aaf455f21a46c2bef8ecc057b9b44c38f598d08bf51d66555bc32c85ad8f"
       define_method(:install) do
         bin.install "manifest-cli"
         bash_completion.install "completions/manifest-cli.bash" => "manifest-cli"
@@ -36,8 +36,8 @@ class ManifestCli < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/manifest-cyber/cli/releases/download/v0.40.2/manifest-cli_linux_arm64.tar.gz"
-      sha256 "2d59c8ea3b5eb540011db375e729ebfc2f0c77938451d78e2a3a665ee3efc77f"
+      url "https://github.com/manifest-cyber/cli/releases/download/v0.40.3/manifest-cli_linux_arm64.tar.gz"
+      sha256 "e80218130c9763c43ad94ce740ba2d28d2d8057d2a3754c0586eb1417c5ca053"
       define_method(:install) do
         bin.install "manifest-cli"
         bash_completion.install "completions/manifest-cli.bash" => "manifest-cli"
